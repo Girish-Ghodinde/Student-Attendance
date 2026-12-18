@@ -1,0 +1,15 @@
+.env
+*.pem
+*.key
+id_rsa
+id_ed25519
+config/database.php
+config/*.sql
+setup_admin.php
+attend.session.sql
+attend_session.sql
+*.sqlite
+*.lnk
+.vscode/
+student_attendas/
+__pycache__/

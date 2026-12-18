@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #222; }
+.topnav { background: #2c3e50; padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.topnav a { color: #fff; text-decoration: none; }
+.topnav a:hover { text-decoration: underline; }
+.topnav .brand { font-weight: bold; margin-right: auto; }
+.topnav .logout { background: #e74c3c; padding: 6px 12px; border-radius: 4px; }
+.container { max-width: 1100px; margin: 25px auto; padding: 0 20px; }
+h1, h2 { color: #2c3e50; }
+table { width: 100%; border-collapse: collapse; background: #fff; margin-top: 15px; }
+th, td { padding: 10px; border: 1px solid #ddd; text-align: left; }
+th { background: #34495e; color: #fff; }
+table.profile th { width: 180px; background: #ecf0f1; color: #2c3e50; }
+form.form-grid { display: flex; flex-wrap: wrap; gap: 10px; background: #fff; padding: 15px; border-radius: 6px; }
+input, select { padding: 9px; border: 1px solid #bbb; border-radius: 4px; min-width: 180px; }
+button { padding: 9px 18px; background: #27ae60; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+button:hover { background: #219a52; }
+.cards { display: flex; flex-wrap: wrap; gap: 20px; }
+.card { background: #fff; padding: 20px; border-radius: 8px; flex: 1; min-width: 200px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+.card .big { font-size: 32px; font-weight: bold; color: #2980b9; margin: 0; }
+.msg { padding: 10px; border-radius: 4px; }
+.msg.success { background: #d4edda; color: #155724; }
+.msg.error { background: #f8d7da; color: #721c24; }
+a.danger { color: #c0392b; }
+td.low { color: #c0392b; font-weight: bold; }
+td.good { color: #27ae60; font-weight: bold; }
+.hint { color: #777; font-size: 14px; }
+body.login-page { display: flex; justify-content: center; align-items: center; height: 100vh; }
+.login-box { background: #fff; padding: 30px; border-radius: 8px; width: 320px; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+.login-box form { display: flex; flex-direction: column; gap: 12px; }
+.login-box input { min-width: 0; }
